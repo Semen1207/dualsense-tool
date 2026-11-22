@@ -14,7 +14,7 @@ Double-click the HTML file, connect your controller, and go. No build step, no `
 |---|---|
 | **Touchpad** (2 fingers, position + pressure-proximity) | ✅ |
 | **Touchpad click** | ✅ (lightbar flashes red) |
-| **Battery level + charging status** | ⚠️: Doesn't work on BlueTooth |
+| **Battery level + charging status** | ⚠️ (Doesn't work on BlueTooth) |
 | **Lightbar control** | ✅ (battery-gradient idle, touch-brightness, click-red, trigger-hold-blue) |
 | **Adaptive triggers L2 / R2** (force + start) | ✅ |
 | **USB + Bluetooth auto-detection** | ✅ (report `0x02` vs `0x31` + CRC32) |
